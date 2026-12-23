@@ -2,7 +2,7 @@
   <img alt="I make complicated software clear. Hassam Sohail, software engineer and product builder." src="assets/header.webp" width="100%">
 </a>
 
-I'm a software engineer and product builder. I make tools of my own, and websites for clients. My tools share one idea: **your files should stay yours.** No account you don't need, no cloud you didn't choose.
+I'm a software engineer. I design and build my own products, and they share one idea: **your files should stay yours.** No account you don't need, no cloud you didn't choose.
 
 [Website](https://www.hassamsohail.com) · [Work](https://www.hassamsohail.com/work) · [Writing](https://www.hassamsohail.com/writing) · [LinkedIn](https://www.linkedin.com/in/hassam-sohail)
 
@@ -31,10 +31,11 @@ svar env use staging
 
 [Website](https://www.secretvariable.com) · [Documentation](https://www.secretvariable.com/docs) · [Source](https://github.com/OxygenOP/SecretVariable)
 
-## Also by me
+## MD File Editor
 
-- **[MD File Editor](https://md-file-editor-website-five.vercel.app/)** opens, edits and exports Markdown on your own device. No account, no upload. [Downloads](https://github.com/OxygenOP/md-file-editor-downloads/releases)
-- **[Silicon Desert Media](https://www.silicondesertmedia.com/en)** is a media company's website in English and Arabic, built for a client.
+**Opens Markdown files as readable pages, without uploading them.** Read, edit or do both side by side, then export to PDF or HTML. In the browser, and on macOS, Windows and Linux.
+
+[Open it](https://md-file-editor-website-five.vercel.app/) · [Downloads](https://github.com/OxygenOP/md-file-editor-downloads/releases)
 
 ## How I work
 
