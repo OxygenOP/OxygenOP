@@ -2,7 +2,7 @@
   <img alt="I make complicated software clear. Hassam Sohail, software engineer and product builder." src="assets/header.webp" width="100%">
 </a>
 
-I lead development and projects at **BoxBuy**, a hospitality company in Poland. I work out what needs building, make the trade-offs visible, write the code and see it through to release. Outside work, I build tools for problems I keep running into.
+I'm a software engineer and product builder. I make tools of my own, and websites for clients. My tools share one idea: **your files should stay yours.** No account you don't need, no cloud you didn't choose.
 
 [Website](https://www.hassamsohail.com) · [Work](https://www.hassamsohail.com/work) · [Writing](https://www.hassamsohail.com/writing) · [LinkedIn](https://www.linkedin.com/in/hassam-sohail)
 
